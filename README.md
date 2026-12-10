@@ -138,7 +138,7 @@ Download the pretrained source model checkpoints from [Google Drive](https://dri
 | ModelNet-40C | `checkpoint/pointnet.pth` | `checkpoint/GDANet.t7` |
 | ScanObjectNN-C | `checkpoint_scan/pointnet.pth` | `checkpoint_scan/GDANet.t7` |
 | ShapeNet-C | `checkpoint_shapenet/pointnet_trained.pth` | `checkpoint_shapenet/GDANet.t7` |
-| SydneyUrban-C | `checkpoint_SydneyUrban/pointnet_trained_199.pth` | `checkpoint_SydneyUrban/GDANet.t7` |
+| SydneyUrban-C | `checkpoint_SydneyUrban/pointnet_trained_199.pth` | - |
 
 Use checkpoints with state-dictionary formats compatible with the respective source model loaders. Source model training is separate from the proposed adaptation procedure. No source training data or retraining is needed for 3D-BBDA once source predictions are available.
 
