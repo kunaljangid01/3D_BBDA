@@ -87,7 +87,7 @@ python -c "from pointnet2_ops import pointnet2_utils; print('PointNet++ operator
 | SydneyUrban-C | 14 | 13 | PointNet |
 
 
-Download the benchmark datasets from [Google Drive — Datasets](https://drive.google.com/drive/folders/1Rv1SFOLM32Z7hARtfCmszv2A7-cEoRF9?usp=sharing). Extract the downloaded archives, if applicable, and arrange the dataset files according to the directory structure below. The dataset files are not bundled with the supplied code.
+Download the benchmark datasets from [Google Drive — Datasets](https://drive.google.com/drive/folders/1Q-0c8ECdF9Gp4AeAlbfAdPk-14IpM67y?usp=sharing). Extract the downloaded archives, if applicable, and arrange the dataset files according to the directory structure below. The dataset files are not bundled with the supplied code.
 
 The ScanObjectNN-C, ShapeNet-C and SydneyUrban-C loaders read NumPy arrays named `data_<corruption>_<severity>.npy` and `label.npy`. The following is a suggested local layout (use the corresponding benchmark files for each directory):
 
