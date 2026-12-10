@@ -44,8 +44,8 @@ The experiments in the paper were conducted with PyTorch on an NVIDIA A100 GPU (
 From the repository root, create an isolated environment (Python 3.8 is a suggested starting point):
 
 ```bash
-conda create -n 3d-bbda python=3.8 -y
-conda activate 3d-bbda
+conda create -n 3d_bbda_env python=3.8 -y
+conda activate 3d_bbda_env
 ```
 
 Install a CUDA-enabled PyTorch build compatible with your GPU, CUDA toolkit and compiler. For the original PyTorch version, refer to the [PyTorch previous versions instructions](https://pytorch.org/get-started/previous-versions/). A CUDA toolkit with `nvcc` is needed if compiling the PointNet++ extension.
@@ -114,7 +114,7 @@ Update the `test_data_path` defaults or pass the corresponding local directory t
 
 | Dataset | Loader file | Dataset class | Suggested local directory |
 | :--- | :--- | :--- | :--- |
-| ModelNet-40C | `datasets/data_mn40.py` (required, missing from archive) | `ModelNet40C` | `./data/modelnet40_c/` |
+| ModelNet-40C | `datasets/data_mn40.py`  | `ModelNet40C` | `./data/modelnet40_c/` |
 | ScanObjectNN-C | `datasets/data_scan.py` | `ScanObjectNNC` | `./data/scanobjectnn_c/` |
 | ShapeNet-C | `datasets/data_shapenetv2.py` | `ShapeNetC` | `./data/shapenet_corruption/` |
 | SydneyUrban-C | `datasets/data_SydneyUrban.py` | `SydneyUrbanC` | `./data/SydneyUrban_corruption/` |
