@@ -2,7 +2,7 @@
 
 **WACV 2027**
 
-[Shivangi Rai](https://shivangiraii.github.io/)\*, [Kunal Jangid](mailto:kunal24@iiserb.ac.in)\*, [Vaibhav Kumar](mailto:vaibhav@iiserb.ac.in)†, and [Vinod K Kurmi](mailto:vinodkk@iiserb.ac.in)
+[Shivangi Rai](https://shivangiraii.github.io/)\*, [Kunal Jangid](https://kunaljangid01.github.io/)\*, [Vaibhav Kumar](https://sites.google.com/view/vaibhavkumar1/home)†, and [Vinod K Kurmi](https://vinodkkurmi.github.io/)
 
 Department of Data Science and Engineering, Indian Institute of Science Education and Research Bhopal, India
 
@@ -27,38 +27,11 @@ Our framework combines pseudo-label-guided target prototype construction, Gaussi
 
 ## Method
 
-```mermaid
-flowchart TD
-    A[Unlabeled target point clouds] --> B[Frozen source predictor]
-    A --> C[Non-parametric PointNN encoder]
-    B --> D[Source logits and pseudo-labels]
-    C --> E[Target features]
-    D --> F[Class-wise target prototypes]
-    E --> F
-    G[Gaussian-perturbed target stream] --> H[Gaussian prototype prior]
-    H --> I[Completed prototype memory]
-    F --> I
-    I --> J[Shared-subspace alignment]
-    E --> J
-    J --> K[Alignment logits]
-    D --> L[Weighted prediction fusion]
-    K --> L
-    L --> M[Final predictions]
-```
+<p align="center">
+  <img src="assets/3d_bbda_main.png" width="85%" alt="3D-BBDA framework overview">
+</p>
 
-1. **Feature extraction and pseudo-labeling:** Obtain target features using the frozen non-parametric PointNN encoder and pseudo-labels from the black-box source predictor.
-2. **Prototype generation:** Aggregate target features by pseudo-label and compute class-wise mean prototypes over the target buffer.
-3. **Gaussian-perturbed prototype prior:** Construct prototypes from an unlabeled Gaussian-corrupted target stream. Complete missing classes using the Gaussian prior, with a global mean fallback if a class is absent even in that stream.
-4. **Shared-subspace alignment:** Project target features and prototype memory into a common latent space using Transfer Component Analysis (TCA), followed by similarity-based classification.
-5. **Weighted prediction module:** Combine source logits with alignment logits using a fixed fusion weight.
 
-The final prediction is obtained as
-
-$$
-\ell_{\mathrm{final}} = \lambda \ell_s + (1-\lambda)\ell_{\mathrm{am}},
-$$
-
-where $\ell_s$ denotes source logits, $\ell_{\mathrm{am}}$ denotes alignment logits, and $\lambda$ controls the contribution of the source predictor.
 
 3D-BBDA assumes a closed-set adaptation setting in which the source and target domains share the same class label space. The evaluation scripts load frozen source checkpoints locally to emulate a black-box predictor; source-model weights and features are not required by the adaptation algorithm itself. Ground-truth target labels are used to calculate evaluation metrics, not to construct the target prototypes or alignment.
 
