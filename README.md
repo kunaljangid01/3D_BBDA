@@ -2,7 +2,7 @@
 
 **WACV 2027**
 
-[Shivangi Rai](mailto:shivangir23@iiserb.ac.in)\*, [Kunal Jangid](mailto:kunal24@iiserb.ac.in)\*, [Vaibhav Kumar](mailto:vaibhav@iiserb.ac.in)†, and [Vinod K Kurmi](mailto:vinodkk@iiserb.ac.in)
+[Shivangi Rai]([[mailto:shivangir23@iiserb.ac.in](https://shivangiraii.github.io/)](https://shivangiraii.github.io/))\*, [Kunal Jangid](mailto:kunal24@iiserb.ac.in)\*, [Vaibhav Kumar](mailto:vaibhav@iiserb.ac.in)†, and [Vinod K Kurmi](mailto:vinodkk@iiserb.ac.in)
 
 Department of Data Science and Engineering, Indian Institute of Science Education and Research Bhopal, India
 
