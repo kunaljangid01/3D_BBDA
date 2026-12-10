@@ -130,7 +130,8 @@ The corruption order starts with `gaussian` to initialize the Gaussian prototype
 
 ## Pre-trained Source Models
 
-The evaluation scripts expect the following checkpoint names relative to the repository root. Use the source checkpoints corresponding to each dataset and backbone; the directories in the supplied archive are empty.
+Download the pretrained source model checkpoints from [Google Drive](https://drive.google.com/drive/folders/1iV8aZr0c_-YbcvYg-wjemmjmCl3LHlbG?usp=sharing). Place the downloaded files in their corresponding checkpoint directories at the repository root, following the filenames listed below. Use the source checkpoints corresponding to each dataset and backbone.
+
 
 | Dataset | PointNet checkpoint | GDANet checkpoint |
 | :--- | :--- | :--- |
@@ -178,13 +179,7 @@ python 3D_BBDA_shapenet.py --pth GDANet
 python 3D_BBDA_SydneyUrban.py --pth pointnet --lambda_V 0.05
 ```
 
-An additional GDANet evaluation configuration is provided in `run.sh`, but is not part of the SydneyUrban-C results reported in Table 5:
-
-```bash
-python 3D_BBDA_SydneyUrban.py --pth GDANet --lambda_V 0.3
-```
-
-### Run all configurations
+### Run all configurations using single script file.
 
 ```bash
 bash run.sh
@@ -215,7 +210,7 @@ Fusion weights used by the provided scripts:
 | ModelNet-40C | 0.10 | 0.10 |
 | ScanObjectNN-C | 0.20 | 0.20 |
 | ShapeNet-C | 0.05 | 0.30 |
-| SydneyUrban-C | 0.05 | 0.30 (additional configuration) |
+| SydneyUrban-C | 0.05 |
 
 The effective weight is hard-coded as `p` in the ModelNet-40C, ScanObjectNN-C and ShapeNet-C scripts. Although the ModelNet-40C parser accepts `--lambda_V`, its current fusion implementation uses `p = 0.1`. SydneyUrban-C uses the `--lambda_V` argument directly. The values above are fixed during adaptation.
 
@@ -285,6 +280,7 @@ If you find our work useful in your research, please cite:
   booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
   year      = {2027}
 }
+
 ```
 
 ## Acknowledgements
@@ -295,6 +291,6 @@ Our implementation builds upon the non-parametric point cloud feature extraction
 
 For questions regarding the paper or implementation, please open a GitHub issue or contact:
 
-- Shivangi Rai — [shivangir23@iiserb.ac.in](mailto:shivangir23@iiserb.ac.in)
 - Kunal Jangid — [kunal24@iiserb.ac.in](mailto:kunal24@iiserb.ac.in)
-- Vaibhav Kumar (corresponding author) — [vaibhav@iiserb.ac.in](mailto:vaibhav@iiserb.ac.in)
+- Shivangi Rai — [shivangir23@iiserb.ac.in](mailto:shivangir23@iiserb.ac.in)
+
