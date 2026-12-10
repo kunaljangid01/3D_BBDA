@@ -27,7 +27,6 @@ python 3D_BBDA_shapenet.py --pth GDANet
 # SydneyUrban-C Dataset
 python 3D_BBDA_SydneyUrban.py --pth pointnet --lambda_V 0.05
 
-python 3D_BBDA_SydneyUrban.py --pth GDANet --lambda_V 0.3
 
 
 
