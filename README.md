@@ -285,7 +285,7 @@ If you find our work useful in your research, please cite:
 
 ## Acknowledgements
 
-Our implementation builds upon the non-parametric point cloud feature extraction of PointNN and the backpropagation-free test-time adaptation framework BFTT3D. We thank the authors of these methods, the source backbone implementations (PointNet and GDANet), and the benchmark dataset providers for making their research resources available.
+Our implementation builds upon the non-parametric point cloud feature extraction of PointNN and the backpropagation-free test-time adaptation framework [BFTT3D](https://github.com/abie-e/BFTT3D) . We thank the authors of these methods, the source backbone implementations ([PointNet](https://github.com/charlesq34/pointnet) and [GDANet](https://github.com/mutianxu/GDANet)), and the benchmark dataset providers for making their research resources available.
 
 ## Contact
 
